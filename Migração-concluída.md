@@ -1,1 +1,2 @@
 PerfilUtilizador.aspx
+MotorPesquisa.aspx
